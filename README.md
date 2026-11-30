@@ -1,7 +1,7 @@
 #  Hey, I'm Tsgabu!
 
 <p align="center">
-  <img src="./assets/banner.png.JFIF" width="100%" alt="Tsgabu Developer Banner"/>
+  <img src="./assets/banner.png" width="100%" alt="Tsgabu Developer Banner"/>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td width="40%" align="center">
-  <img src="./assets/aesthetic dp for Instagram.JFIF" width="100%" alt="Developer illustration"/>
+  <img src="./assets/about.png" width="100%" alt="Developer illustration"/>
 </td>
 <td width="60%">
 
