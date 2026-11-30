@@ -65,10 +65,39 @@ I'm currently building **AQIM** and exploring **HIBR AI**.
 </p>
 ---
 
-##  FEATURED PROJECTS
+## 🚀 FEATURED PROJECTS
 
--  **[AQIM](https://github.com/tsgabu-dev/AQIM)** — Construction management platform.
--  **HIBR AI** — Exploring multi-agent AI systems.
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3> AQIM</h3>
+<p>A multi-tenant construction management platform designed to streamline construction business operations.</p>
+
+<p><b>Tech Stack</b></p>
+<p>
+<img src="https://skillicons.dev/icons?i=nestjs,ts,postgres,prisma" height="40"/>
+</p>
+
+<a href="https://github.com/tsgabu-dev/AQIM">View Repository →</a>
+</td>
+
+<td width="50%" valign="top">
+<h3> HIBR AI</h3>
+<p>A multi-agent AI platform exploring intelligent collaboration and problem-solving using multiple AI providers.</p>
+
+<p><b>Tech Stack</b></p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,fastapi,openai" height="40"/>
+</p>
+
+<i>Currently exploring</i>
+</td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://github.com/tsgabu-dev?tab=repositories">Explore All My Repositories →</a>
+</p>
 
 ---
 
