@@ -35,7 +35,9 @@ I'm a Computer Science student at **Mekelle University**, passionate about techn
 
 My interests include **Full-Stack Development, Backend Engineering, and Artificial Intelligence**.
 
-I'm currently building **AQIM** and exploring **HIBR AI**.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=tsgabu-dev&label=PROFILE+VIEWS&color=6C63FF&style=for-the-badge" alt="Profile views"/>
+</p>
 
 </td>
 </tr>
