@@ -113,11 +113,13 @@ My interests include **Full-Stack Development, Backend Engineering, and Artifici
 
 ---
 
+
 ## 🐍 CONTRIBUTION ACTIVITY
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/tsgabu-dev/tsgabu-dev/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+  <img src="https://raw.githubusercontent.com/Tsgabu-dev/Tsgabu-Measho/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
 </p>
+
 
 ##  LET'S CONNECT
 
