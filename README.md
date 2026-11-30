@@ -1,14 +1,24 @@
 #  Hey, I'm Tsgabu!
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Tsgabu Developer Banner"/>
+  <img src="./assets/banner1.png" width="100%" alt="Tsgabu Developer Banner"/>
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/tsgabu-dev">GITHUB</a> ·
-  <a href="https://tsgabu.netlify.app">PORTFOLIO</a> ·
-  <a href="YOUR_LINKEDIN_URL">LINKEDIN</a>
+  <a href="https://github.com/tsgabu-dev">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="https://tsgabu.netlify.app">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+  &nbsp;
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
 </p>
+
 
 ---
 
@@ -32,40 +42,40 @@ I'm currently building **AQIM** and exploring **HIBR AI**.
 </table>
 
 <p align="center">
-  **STILL LEARNING. STILL BUILDING. ALWAYS IMPROVING.**
+  STILL LEARNING. STILL BUILDING. ALWAYS IMPROVING.
 </p>
 
 ---
 
-## 🛠️ TECH STACK
+##  TECH STACK
 
-### 🎨 Frontend Development
+###  Frontend Development
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 </p>
 
-### ⚙️ Backend Development
+###  Backend Development
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,nestjs" />
 </p>
 
-### 💻 Programming Languages
+###  Programming Languages
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,php" />
 </p>
 
-### 🗄️ Databases & ORMs
+###  Databases & ORMs
 <p>
   <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" />
 </p>
 
-### 🔧 Tools & Technologies
+###  Tools & Technologies
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
 </p>
 ---
 
-## 🚀 FEATURED PROJECTS
+##  FEATURED PROJECTS
 
 <table>
 <tr>
