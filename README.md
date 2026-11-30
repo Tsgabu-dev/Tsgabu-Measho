@@ -39,10 +39,30 @@ I'm currently building **AQIM** and exploring **HIBR AI**.
 
 ## 🛠️ TECH STACK
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,react,html,css,tailwind,nodejs,nestjs,postgres,prisma,docker,git,github" />
+### 🎨 Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind" />
 </p>
 
+### ⚙️ Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs" />
+</p>
+
+### 💻 Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,php" />
+</p>
+
+### 🗄️ Databases & ORMs
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,prisma" />
+</p>
+
+### 🔧 Tools & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode" />
+</p>
 ---
 
 ##  FEATURED PROJECTS
