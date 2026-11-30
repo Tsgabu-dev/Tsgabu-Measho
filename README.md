@@ -126,5 +126,14 @@ My interests include **Full-Stack Development, Backend Engineering, and Artifici
 [GitHub](https://github.com/tsgabu-dev) · [Portfolio](https://tsgabu.netlify.app) · [LinkedIn](YOUR_LINKEDIN_URL)
 
 <p align="center">
-  *Building ideas into reality, one project at a time. 🚀*
+   Building ideas into reality, one project at a time.
+</p>
+<p align="center">
+  <b>Thanks for visiting my profile!</b>
+  <br/>
+  <i>Let's build something meaningful together.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=120&section=footer" width="100%"/>
 </p>
