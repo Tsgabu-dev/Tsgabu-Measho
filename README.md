@@ -37,15 +37,11 @@ I'm currently building **AQIM** and exploring **HIBR AI**.
 
 ---
 
-## 🛠️ TECHNOLOGIES
+## 🛠️ TECH STACK
 
-**Languages:** Python · JavaScript · TypeScript · Java · C++
-
-**Frontend:** React · HTML · CSS · Tailwind CSS
-
-**Backend:** Node.js · NestJS · REST APIs
-
-**Tools:** PostgreSQL · Prisma · Git · Docker
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp,react,html,css,tailwind,nodejs,nestjs,postgres,prisma,docker,git,github" />
+</p>
 
 ---
 
