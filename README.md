@@ -1,7 +1,7 @@
-# 👋 Hey, I'm Tsgabu!
+#  Hey, I'm Tsgabu!
 
 <p align="center">
-  <img src="./assets/banner.png" width="100%" alt="Tsgabu Developer Banner"/>
+  <img src="./assets/banner.png.JFIF" width="100%" alt="Tsgabu Developer Banner"/>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 <table>
 <tr>
 <td width="40%" align="center">
-  <img src="./assets/about.png" width="100%" alt="Developer illustration"/>
+  <img src="./assets/aesthetic dp for Instagram.JFIF" width="100%" alt="Developer illustration"/>
 </td>
 <td width="60%">
 
@@ -49,14 +49,14 @@ I'm currently building **AQIM** and exploring **HIBR AI**.
 
 ---
 
-## 🚀 FEATURED PROJECTS
+##  FEATURED PROJECTS
 
-- 🏗️ **[AQIM](https://github.com/tsgabu-dev/AQIM)** — Construction management platform.
-- 🤖 **HIBR AI** — Exploring multi-agent AI systems.
+-  **[AQIM](https://github.com/tsgabu-dev/AQIM)** — Construction management platform.
+-  **HIBR AI** — Exploring multi-agent AI systems.
 
 ---
 
-## 🤝 LET'S CONNECT
+##  LET'S CONNECT
 
 [GitHub](https://github.com/tsgabu-dev) · [Portfolio](https://tsgabu.netlify.app) · [LinkedIn](YOUR_LINKEDIN_URL)
 
